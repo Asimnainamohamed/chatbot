@@ -1,0 +1,227 @@
+================================================================
+             MOVIE DATABASE FOR CHATBOT
+             Total Movies: 15
+================================================================
+
+----------------------------------------------------------------
+1. THE SHAWSHANK REDEMPTION (1994)
+----------------------------------------------------------------
+Genre       : Drama
+Director    : Frank Darabont
+Cast        : Tim Robbins, Morgan Freeman
+Duration    : 142 min
+Language    : English
+Country     : USA
+IMDb Rating : 9.3/10
+Description : Two imprisoned men bond over a number of years,
+              finding solace and eventual redemption through
+              acts of common decency.
+Awards      : Oscar nominated for Best Picture
+
+----------------------------------------------------------------
+2. THE DARK KNIGHT (2008)
+----------------------------------------------------------------
+Genre       : Action / Thriller
+Director    : Christopher Nolan
+Cast        : Christian Bale, Heath Ledger, Aaron Eckhart
+Duration    : 152 min
+Language    : English
+Country     : USA / UK
+IMDb Rating : 9.0/10
+Description : Batman faces the Joker, a criminal mastermind
+              who wants to plunge Gotham City into anarchy.
+Awards      : Oscar Win - Best Supporting Actor (Heath Ledger)
+
+----------------------------------------------------------------
+3. INCEPTION (2010)
+----------------------------------------------------------------
+Genre       : Sci-Fi / Thriller
+Director    : Christopher Nolan
+Cast        : Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page
+Duration    : 148 min
+Language    : English
+Country     : USA / UK
+IMDb Rating : 8.8/10
+Description : A thief who steals corporate secrets through
+              dream-sharing technology is given the task of
+              planting an idea into someone's mind.
+Awards      : 4 Oscar Wins including Best Cinematography
+
+----------------------------------------------------------------
+4. INTERSTELLAR (2014)
+----------------------------------------------------------------
+Genre       : Sci-Fi / Adventure
+Director    : Christopher Nolan
+Cast        : Matthew McConaughey, Anne Hathaway, Jessica Chastain
+Duration    : 169 min
+Language    : English
+Country     : USA / UK
+IMDb Rating : 8.7/10
+Description : A team of explorers travel through a wormhole
+              in space to ensure humanity's survival.
+Awards      : Oscar Win - Best Visual Effects
+
+----------------------------------------------------------------
+5. PARASITE (2019)
+----------------------------------------------------------------
+Genre       : Thriller / Drama
+Director    : Bong Joon-ho
+Cast        : Song Kang-ho, Lee Sun-kyun, Cho Yeo-jeong
+Duration    : 132 min
+Language    : Korean
+Country     : South Korea
+IMDb Rating : 8.5/10
+Description : A poor family schemes to become employed by a
+              wealthy family by infiltrating their household.
+Awards      : 4 Oscar Wins including Best Picture
+              (first non-English film to win)
+
+----------------------------------------------------------------
+6. THE GODFATHER (1972)
+----------------------------------------------------------------
+Genre       : Crime / Drama
+Director    : Francis Ford Coppola
+Cast        : Marlon Brando, Al Pacino, James Caan
+Duration    : 175 min
+Language    : English
+Country     : USA
+IMDb Rating : 9.2/10
+Description : The aging patriarch of an organized crime dynasty
+              transfers control of his empire to his son.
+Awards      : 3 Oscar Wins including Best Picture
+
+----------------------------------------------------------------
+7. AVENGERS: ENDGAME (2019)
+----------------------------------------------------------------
+Genre       : Action / Superhero
+Director    : Anthony Russo, Joe Russo
+Cast        : Robert Downey Jr., Chris Evans, Scarlett Johansson
+Duration    : 181 min
+Language    : English
+Country     : USA
+IMDb Rating : 8.4/10
+Description : After Thanos wipes out half of all life, the
+              Avengers assemble for a final stand to reverse
+              his actions.
+Awards      : Highest-grossing film of 2019 ($2.8B worldwide)
+
+----------------------------------------------------------------
+8. FORREST GUMP (1994)
+----------------------------------------------------------------
+Genre       : Drama / Romance
+Director    : Robert Zemeckis
+Cast        : Tom Hanks, Robin Wright, Gary Sinise
+Duration    : 142 min
+Language    : English
+Country     : USA
+IMDb Rating : 8.8/10
+Description : A man with a low IQ accidentally influences
+              several major historical events in 20th-century
+              America.
+Awards      : 6 Oscar Wins including Best Picture and Best Actor
+
+----------------------------------------------------------------
+9. 3 IDIOTS (2009)
+----------------------------------------------------------------
+Genre       : Comedy / Drama
+Director    : Rajkumar Hirani
+Cast        : Aamir Khan, R. Madhavan, Sharman Joshi
+Duration    : 170 min
+Language    : Hindi
+Country     : India
+IMDb Rating : 8.4/10
+Description : Two friends search for their long-lost companion
+              while reliving memories of their college days.
+Awards      : Filmfare Award for Best Film
+
+----------------------------------------------------------------
+10. SPIRITED AWAY (2001)
+----------------------------------------------------------------
+Genre       : Animation / Fantasy
+Director    : Hayao Miyazaki
+Cast        : Daveigh Chase, Suzanne Pleshette (English dub)
+Duration    : 125 min
+Language    : Japanese
+Country     : Japan
+IMDb Rating : 8.6/10
+Description : A young girl gets trapped in a mysterious spirit
+              world and must work to find a way back to her
+              parents.
+Awards      : Oscar Win - Best Animated Feature
+
+----------------------------------------------------------------
+11. THE LION KING (1994)
+----------------------------------------------------------------
+Genre       : Animation / Adventure
+Director    : Roger Allers, Rob Minkoff
+Cast        : Matthew Broderick, James Earl Jones, Jeremy Irons
+Duration    : 88 min
+Language    : English
+Country     : USA
+IMDb Rating : 8.5/10
+Description : A young lion prince flees his kingdom after his
+              father's murder and must reclaim his throne.
+Awards      : 2 Oscar Wins including Best Original Score
+
+----------------------------------------------------------------
+12. TITANIC (1997)
+----------------------------------------------------------------
+Genre       : Romance / Drama
+Director    : James Cameron
+Cast        : Leonardo DiCaprio, Kate Winslet, Billy Zane
+Duration    : 194 min
+Language    : English
+Country     : USA
+IMDb Rating : 7.9/10
+Description : A fictionalized account of the sinking of the
+              RMS Titanic through two star-crossed lovers.
+Awards      : 11 Oscar Wins including Best Picture and
+              Best Director
+
+----------------------------------------------------------------
+13. BAAHUBALI: THE BEGINNING (2015)
+----------------------------------------------------------------
+Genre       : Action / Epic
+Director    : S.S. Rajamouli
+Cast        : Prabhas, Rana Daggubati, Anushka Shetty
+Duration    : 159 min
+Language    : Telugu / Tamil / Hindi
+Country     : India
+IMDb Rating : 8.0/10
+Description : A young man raised in isolation discovers his
+              true destiny as a fearless warrior.
+Awards      : National Film Award for Best Special Effects
+
+----------------------------------------------------------------
+14. JOKER (2019)
+----------------------------------------------------------------
+Genre       : Crime / Drama
+Director    : Todd Phillips
+Cast        : Joaquin Phoenix, Robert De Niro, Zazie Beetz
+Duration    : 122 min
+Language    : English
+Country     : USA
+IMDb Rating : 8.4/10
+Description : A failed stand-up comedian descends into madness
+              and becomes the iconic DC villain, the Joker.
+Awards      : 2 Oscar Wins - Best Original Score,
+              Best Actor (Joaquin Phoenix)
+
+----------------------------------------------------------------
+15. PULP FICTION (1994)
+----------------------------------------------------------------
+Genre       : Crime / Thriller
+Director    : Quentin Tarantino
+Cast        : John Travolta, Uma Thurman, Samuel L. Jackson
+Duration    : 154 min
+Language    : English
+Country     : USA
+IMDb Rating : 8.9/10
+Description : The lives of two mob hitmen, a boxer, a gangster
+              and his wife intertwine in violent incidents.
+Awards      : Oscar Win - Best Original Screenplay,
+              Palme d Or at Cannes
+
+================================================================
+END OF MOVIE DATABASE
+================================================================
